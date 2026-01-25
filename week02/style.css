@@ -1,0 +1,121 @@
+ /* universal */
+ *{box-sizing: border-box;
+  font-weight: 300;
+
+  font-style: normal;
+  
+  padding: 0%;
+  margin: 0%;
+}
+body{
+  font-family: Arial, Helvetica, sans-serif;
+  
+
+}
+:root{
+  --text-color:white;
+}
+.container{
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 0 15px;
+
+}
+header{
+  background-color: rgb(230, 233, 232);
+  border-bottom: 1px solid black;
+}
+
+.nav-bar {
+display: flex;
+gap: 15px;
+align-items: end;
+
+}
+
+.h1{
+  margin: 0%;
+}
+.container{
+display: flex;
+justify-content: space-between;
+align-items: center;
+
+}
+.logo{
+font-size: 1.5rem;
+color: black;
+
+
+}
+.nav-bar nav{
+  display: flex;
+  gap: 1.5rem;
+  align-items: center;
+
+}
+.nav-bar nav a{
+text-decoration: none;
+color: blue;
+font-size: 1rem;
+}
+.btn-reg{
+  background-color: black;
+  color: antiquewhite !important;
+  padding: 10px;
+  border-radius: 10rem;
+}
+.nav-bar nav a:hover {
+   background-color: black;
+  color: antiquewhite !important;
+  padding: 10px;
+  border-radius: 10rem;
+}
+/* herosection styles */
+.herocontent{
+  display: flex;
+  gap: 4rem;
+  align-items: center;
+  padding-top: 20px;
+
+}
+.heroimage img {
+  height: 400px;
+  border-radius: 30px;
+}
+.imageplacement{
+  justify-content: center;
+}
+.herotext{
+ font-size: 2rem;
+  margin-bottom: 1.5rem;
+}
+.herotext strong {
+font-size: 2rem;
+color: rgb(9, 114, 74);
+
+}
+.features{
+  background-color: rgb(11, 7, 84);
+}
+.features h2 {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+.feature-cards{
+  display: flex;
+  gap: 2rem;
+}
+
+.card {
+  background-color: aquamarine;
+  padding: 2rem;
+  border: 1px solid black;
+  border-radius: 20px;
+}
+.card h3 {
+color: black;
+font-size: 1.2rem;
+margin-bottom: 1.2rem;
+
+}
